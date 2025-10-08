@@ -1,0 +1,29 @@
+2025-09-06 22:01:13,328 - setup_neo4j - INFO - Connecting to Neo4j...
+2025-09-06 22:01:13,330 - setup_neo4j - ERROR - Neo4j setup failed: Couldn't connect to localhost:7687 (resolved to ()):
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [Errno 111] Connection refused)
+2025-09-06 22:16:12,494 - setup_neo4j - INFO - Connecting to Neo4j...
+2025-09-06 22:16:12,496 - setup_neo4j - ERROR - Neo4j setup failed: Couldn't connect to localhost:7687 (resolved to ()):
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [Errno 111] Connection refused)
+2025-09-06 22:17:31,208 - setup_neo4j - INFO - Connecting to Neo4j...
+2025-09-06 22:17:31,209 - setup_neo4j - ERROR - Neo4j setup failed: Couldn't connect to localhost:7687 (resolved to ()):
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [Errno 111] Connection refused)
+2025-09-06 22:47:04,018 - setup_neo4j - INFO - Connecting to Neo4j...
+2025-09-06 22:47:05,538 - setup_neo4j - INFO - Creating constraints...
+2025-09-06 22:47:05,900 - setup_neo4j - INFO - Creating indexes for better performance...
+2025-09-06 22:47:05,953 - setup_neo4j - INFO - Created index: CREATE INDEX user_risk_score IF NOT EXISTS FOR (u:User) ON (u.risk_score)
+2025-09-06 22:47:05,995 - setup_neo4j - INFO - Created index: CREATE INDEX card_risk_score IF NOT EXISTS FOR (c:Card) ON (c.risk_score)
+2025-09-06 22:47:06,039 - setup_neo4j - INFO - Created index: CREATE INDEX ip_risk_score IF NOT EXISTS FOR (i:IP) ON (i.risk_score)
+2025-09-06 22:47:06,083 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_timestamp IF NOT EXISTS FOR (t:Transaction) ON (t.timestamp)
+2025-09-06 22:47:06,124 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_amount IF NOT EXISTS FOR (t:Transaction) ON (t.amount)
+2025-09-06 22:47:06,173 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_fraud IF NOT EXISTS FOR (t:Transaction) ON (t.is_fraud)
+2025-09-06 22:47:06,173 - setup_neo4j - INFO - Neo4j setup completed successfully!
+2025-09-09 23:40:43,689 - setup_neo4j - INFO - Connecting to Neo4j...
+2025-09-09 23:40:46,360 - setup_neo4j - INFO - Creating constraints...
+2025-09-09 23:40:46,893 - setup_neo4j - INFO - Creating indexes for better performance...
+2025-09-09 23:40:46,972 - setup_neo4j - INFO - Created index: CREATE INDEX user_risk_score IF NOT EXISTS FOR (u:User) ON (u.risk_score)
+2025-09-09 23:40:47,023 - setup_neo4j - INFO - Created index: CREATE INDEX card_risk_score IF NOT EXISTS FOR (c:Card) ON (c.risk_score)
+2025-09-09 23:40:47,080 - setup_neo4j - INFO - Created index: CREATE INDEX ip_risk_score IF NOT EXISTS FOR (i:IP) ON (i.risk_score)
+2025-09-09 23:40:47,136 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_timestamp IF NOT EXISTS FOR (t:Transaction) ON (t.timestamp)
+2025-09-09 23:40:47,193 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_amount IF NOT EXISTS FOR (t:Transaction) ON (t.amount)
+2025-09-09 23:40:47,252 - setup_neo4j - INFO - Created index: CREATE INDEX transaction_fraud IF NOT EXISTS FOR (t:Transaction) ON (t.is_fraud)
+2025-09-09 23:40:47,253 - setup_neo4j - INFO - Neo4j setup completed successfully!
